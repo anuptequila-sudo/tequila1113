@@ -1,0 +1,18 @@
+.portfolioSection { padding: 180px 0 120px; min-height: 100vh; }
+.portfolioSection .headerWrapper { display: flex; flex-direction: column; flex-wrap: wrap; justify-content: flex-start; margin-bottom: 4rem; }
+.portfolioSection .headerTitle { flex: 0 0 50%; }
+.portfolioSection .headerText { width: 30%; }
+.portfolioSection .portfolioList { display: flex; flex-flow: row wrap; --gap: calc(var(--space-xs) / 2 * 5); gap: calc(var(--space-xl) * 2) calc(var(--gap) * 2); position: relative; transform-style: preserve-3d; overflow: hidden; margin-top: calc(var(--space-lg) * 2); }
+.portfolioSection .portfolioCard { position: relative; transform-style: preserve-3d; backface-visibility: hidden; }
+.portfolioSection .cardTag { position: absolute; top: 0; left: 0; background: rgba(var(--bg) / 100%); padding: 0.3rem 1rem; font-size: 0.9rem; z-index: 10; text-transform: uppercase; font-weight: 200; margin: -1px; }
+
+.portfolioSection .breadcrumb { margin-bottom: 0; }
+
+.portfolioSection .pagination { display: flex; flex-flow: row wrap; align-items: center; justify-content: center; list-style: none; gap: 40px; margin-top: 120px; }
+.portfolioSection .pagination .page-link { display: flex; padding: 8px 16px; }
+.portfolioSection .pagination .page-link.active { border-bottom: 1px solid rgba(var(--accent) / 100%); }
+
+.portfolioSection .video { width: 100%; height: 100%; object-fit: cover; }
+.portfolioSection .cardTitle { margin-top: 1.5rem; font-size: 2rem; }
+.portfolioSection .cardSubtitle { margin-top: 0.5rem; font-size: 2rem; font-weight: 100; }
+.portfolioSection .spaceparagraph { padding: 0px 3rem; }
